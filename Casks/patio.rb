@@ -1,9 +1,9 @@
 cask "patio" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.12.1"
-  sha256 arm:   "a5365bd7034e446f1e5b279fb45f90f9a1ec583b4b05addc151add621823f2fc",
-         intel: "060368dc5b0661e6144aa71c1850458ca0292f0e0833860b728fd8ad10148cc0"
+  version "0.12.2"
+  sha256 arm:   "2a946dbaf8cbedf7a8013642cd104dc70f23d709922b8b815717637bd1b17c9e",
+         intel: "c54316dd2d63bc3c1d65652b15054cabdcd4abfe11fb0b4e3a9b48bd59716324"
 
   url "https://github.com/epulla/patio/releases/download/v#{version}/patio-darwin-#{arch}.zip"
   name "Patio"
