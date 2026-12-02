@@ -10,6 +10,7 @@ cask "snipzy" do
   depends_on macos: :sonoma
 
   app "Snipzy.app"
+  binary "#{appdir}/Snipzy.app/Contents/MacOS/Snipzy", target: "snipzy"
 
   zap trash: "~/Library/Preferences/com.epulla.snipzy.plist"
 end
