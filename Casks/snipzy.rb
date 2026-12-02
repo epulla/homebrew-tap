@@ -1,6 +1,6 @@
 cask "snipzy" do
-  version "0.6.1"
-  sha256 "e8464cd23cfa6fa70ebe180f9c277d6f7655bc81ecd2a395c406ad2a472da9da"
+  version "0.7.0"
+  sha256 "606e237b2ecd9c7bfb6e307b1ebff0e86d118f906955fe0d3ca64259a3949ad5"
 
   url "https://github.com/epulla/snipzy/releases/download/v#{version}/Snipzy-#{version}.zip"
   name "Snipzy"
